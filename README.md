@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I'm Vaibhav Rikhy</h1>
 <h3 align="center">
-Software Engineer | Backend • AI/ML • Real-Time Systems
+Software Engineer | Backend • Full-Stack • AI/ML • Real-Time Systems
 </h3>
 <p align="center">
   <a href="mailto:vaibhavrikhy@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -14,65 +14,72 @@ Software Engineer | Backend • AI/ML • Real-Time Systems
 
 ---
 
-### 🧭 About Me  
-🎓 **Master's in Computer Engineering** @ *Stevens Institute of Technology* (May 2025)  
-💼 Focused on developing **secure backend systems** and **AI-driven software solutions**  
-⚙️ Experienced with **FastAPI**, **PostgreSQL**, **Docker**, and **AWS** for production-grade systems  
-🤖 Passionate about **machine learning**, **automation**, and **data-driven design**  
+### 🧭 About Me
+🎓 **MS in Computer Engineering** @ *Stevens Institute of Technology* (May 2025), **BTech in Computer Science** @ *GITAM University*
+💼 Software Engineer with 4+ years of experience building **backend services**, **full-stack products**, and **AI-powered features**
+⚙️ Day to day: **Python/FastAPI**, **Node.js**, **Java/Spring Boot**, **React**, **PostgreSQL**, **Redis**, **Docker**, and **AWS**
+🤖 Currently building voice AI and RAG-based systems, and exploring where classic signal processing meets machine learning
+📍 Open to relocating, NYC preferred
 
 ---
 
-### 🧠 Featured Skills  
+### 🧠 Featured Skills
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,react,nodejs,postgresql,mongodb,docker,aws,tensorflow,pytorch,git,githubactions" />
+  <img src="https://skillicons.dev/icons?i=python,java,typescript,fastapi,spring,react,nextjs,nodejs,postgresql,redis,mongodb,supabase,docker,aws,tensorflow,pytorch,git,githubactions" />
 </p>
 
-💬 **Languages:** Python, JavaScript, C++, SQL  
-🚀 **Frameworks:** FastAPI, React, Node.js, Express.js  
-🧩 **AI & ML:** TensorFlow, PyTorch, Scikit-learn, NumPy, Pandas  
-🗄️ **Databases:** PostgreSQL, MongoDB, SQLite  
-☁️ **Cloud & DevOps:** AWS (EC2, S3, Lambda), Docker, GitHub Actions  
-🛠️ **Tools:** Git, VS Code, Postman, Linux, Jupyter Notebook  
+💬 **Languages:** Python, Java, JavaScript, TypeScript, SQL, C++
+🚀 **Backend & Frameworks:** FastAPI, Spring Boot, Node.js, Express.js, REST, GraphQL, JWT, OAuth2
+🎨 **Frontend:** React, Next.js, Vite, Tailwind CSS, React Native, Expo
+🤖 **AI & ML:** LLM integrations, RAG, embeddings, TensorFlow, PyTorch, Scikit-learn, NumPy, Pandas
+🗄️ **Databases & Messaging:** PostgreSQL, MongoDB, Redis, SQL Server, Firebase, Supabase, RabbitMQ, Celery
+☁️ **Cloud & DevOps:** AWS (EC2, S3, Lambda, CloudFormation), Docker, GitHub Actions
+🛠️ **Tools:** Git, VS Code, Postman, Linux, Jupyter Notebook
 
 ---
 
 ### 🧩 Featured Projects
 
-🎸 **AI Guitar Tuner (In Development)**
-Real-time guitar tuner built with React and the Web Audio API featuring DSP-based pitch detection, waveform visualization, FFT spectrum analysis, confidence scoring, and manual string tuning modes. Currently evolving toward a hybrid DSP + Machine Learning tuning engine.
+🎸 **[Guitar Tuner](https://github.com/vaibhavrikhy/guitar-tuner)** (ongoing)
+Real-time guitar tuner built with React, Vite, and the Web Audio API. Uses autocorrelation-based pitch detection, cents calculation, automatic string detection with smoothing, waveform and FFT spectrum visualizers, confidence scoring, and manual string modes. Includes sample recording tooling for dataset collection, laying the groundwork for a hybrid DSP + ML tuning engine.
+*Stack: React, JavaScript, Web Audio API, Canvas, DSP*
 
-📈 **Athletic Performance Predictor**
-Artificial Neural Network–based prediction system trained on TFRRS athlete datasets to analyze and forecast performance metrics using feature-driven modeling and data preprocessing pipelines.
-
-💳 **Fraud Detection System**
-Deep learning–based transaction fraud detection platform utilizing TensorFlow, anomaly detection techniques, feature engineering, and classification models for identifying suspicious financial activity.
-
-🎧 **Music Recommendation System**
-Machine learning recommendation engine leveraging clustering, similarity analysis, and neural networks to generate personalized music suggestions from large-scale music datasets.
-
-🧠 **Anti-Social Online Behaviour Detection**
-NLP-based content moderation system utilizing transformer architectures and text classification techniques to identify toxic, abusive, and anti-social online interactions.
+🍽️ **Fuel Log** (ongoing)
+Personal nutrition tracker with an AI coach, built as an iPhone home-screen PWA. React/Vite frontend, Spring Boot core API, FastAPI AI service, and Supabase for Postgres, auth, and storage. Designed to run entirely on free tiers at $0.
+*Stack: React, Java 21, Spring Boot, FastAPI, Supabase, PostgreSQL*
 
 ⚡ **SaaS Application Backend**
-Production-oriented FastAPI backend implementing JWT authentication, MFA, RBAC, API key management, premium feature gating, PostgreSQL persistence, and Dockerized deployment workflows.
+Production-oriented FastAPI backend with JWT authentication, MFA, RBAC, API key management, premium feature gating, PostgreSQL persistence, and Dockerized deployment.
+*Stack: FastAPI, PostgreSQL, Docker*
 
----
-### 🚀 Highlight Project — AI Guitar Tuner (In Development)
+💳 **Fraud Detection System**
+Deep learning transaction fraud detection pipeline using TensorFlow, SMOTE for imbalanced data, anomaly detection, and feature engineering, tuned for precision and recall.
 
-A real-time guitar tuner built with React and the Web Audio API featuring DSP-based pitch detection, waveform visualization, FFT spectrum analysis, signal confidence estimation, and manual string tuning modes.
+🎧 **Music Recommendation System**
+Hybrid recommender combining clustering, similarity analysis, and neural networks over large music datasets, reaching 92% top-K accuracy.
 
-**Tech Stack:** React, JavaScript, Web Audio API, HTML5 Canvas, DSP
+📈 **Athletic Performance Predictor**
+Neural network prediction system trained on TFRRS athlete data to forecast performance metrics using feature-driven modeling and preprocessing pipelines.
 
-> Currently evolving into a hybrid DSP + Machine Learning system for improved pitch recognition and tuning accuracy.
+🧠 **Anti-Social Online Behaviour Detection**
+NLP content moderation system using transformer architectures and text classification to identify toxic and abusive interactions.
+
 ---
 
 ### 🤖 Currently Working On
 
-🎸 Developing an AI-assisted Guitar Tuner combining Digital Signal Processing (DSP), real-time audio analysis, confidence estimation, and future machine learning–based pitch classification.
+🧠 **Internal AI platform (Python, FastAPI):** Building the backend that centralizes LLM integration and reusable AI capabilities, so multiple products share one consistent, well-tested AI layer instead of each wiring up models on their own.
 
-⚙️ Expanding SaaS backend architecture with Redis caching, GitHub OAuth integration, observability tooling, and scalable service design patterns.
+🎙️ **Voice AI evaluation:** Writing Python evaluation tooling for Qwen3-Omni voice and audio models, to measure how they perform as a lower-latency alternative to a speech-to-text → LLM → text-to-speech pipeline.
 
-🧠 Exploring hybrid DSP + ML systems, agentic AI workflows, and intelligent real-time applications.
+📚 **RAG and voice agents:** Contributing backend APIs and knowledge-base (RAG) integration to a production voice-agent platform built on FastAPI, Twilio, Deepgram, PostgreSQL, Redis, and Celery/RabbitMQ, with a focus on call state, latency, and async job processing.
 
-☁️ Building cloud-native applications leveraging AWS, Docker, CI/CD pipelines, and production-grade deployment practices.
+🍽️ **Fuel Log:** Shipping a free-tier, full-stack, AI-assisted tracker across a React PWA, Spring Boot, and FastAPI.
 
+🧪 Sharpening system design and low-level design skills, and exploring workflow automation with n8n.
+
+---
+
+<p align="center">
+  <em>Open to Software Engineer, Backend, and Full-Stack opportunities. Feel free to reach out.</em>
+</p>
