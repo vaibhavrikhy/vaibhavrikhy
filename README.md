@@ -15,7 +15,7 @@ Software Engineer | Backend • Full-Stack • AI/ML • Real-Time Systems
 ---
 
 ### 🧭 About Me
-🎓 **MS in Computer Engineering** @ *Stevens Institute of Technology* (May 2025), **BTech in Computer Science** @ *GITAM University*
+🎓 **MS in Computer Engineering** @ *Stevens Institute of Technology*, **BTech in Computer Science** @ *GITAM University*
 💼 Software Engineer with 4+ years of experience building **backend services**, **full-stack products**, and **AI-powered features**
 ⚙️ Day to day: **Python/FastAPI**, **Node.js**, **Java/Spring Boot**, **React**, **PostgreSQL**, **Redis**, **Docker**, and **AWS**
 🤖 Currently building voice AI and RAG-based systems, and exploring where classic signal processing meets machine learning.
