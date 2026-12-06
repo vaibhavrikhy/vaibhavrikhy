@@ -80,5 +80,5 @@ NLP content moderation system using transformer architectures and text classific
 ---
 
 <p align="center">
-  <em>Open to Software Engineer, Backend, and Full-Stack opportunities. Feel free to reach out.</em>
+  <em>Open to Software Engineer, Backend, and AI Engineer opportunities. Feel free to reach out.</em>
 </p>
