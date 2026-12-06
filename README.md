@@ -44,7 +44,7 @@ Real-time guitar tuner built with React, Vite, and the Web Audio API. Uses autoc
 *Stack: React, JavaScript, Web Audio API, Canvas, DSP*
 
 🍽️ **Fuel Log** (ongoing)
-Personal nutrition tracker with an AI coach, built as an iPhone home-screen PWA. React/Vite frontend, Spring Boot core API, FastAPI AI service, and Supabase for Postgres, auth, and storage. Designed to run entirely on free tiers at $0.
+Personal nutrition tracker with an AI coach, built as an iPhone home-screen PWA. React/Vite frontend, Spring Boot core API, FastAPI AI service, and Supabase for Postgres, auth, and storage.
 *Stack: React, Java 21, Spring Boot, FastAPI, Supabase, PostgreSQL*
 
 ⚡ **SaaS Application Backend**
@@ -73,7 +73,6 @@ NLP content moderation system using transformer architectures and text classific
 
 📚 **RAG and voice agents:** Contributing backend APIs and knowledge-base (RAG) integration to a production voice-agent platform built on FastAPI, Twilio, Deepgram, PostgreSQL, Redis, and Celery/RabbitMQ, with a focus on call state, latency, and async job processing.
 
-🍽️ **Fuel Log:** Shipping a free-tier, full-stack, AI-assisted tracker across a React PWA, Spring Boot, and FastAPI.
 
 🧪 Sharpening system design and low-level design skills, and exploring workflow automation with n8n.
 
